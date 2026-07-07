@@ -1,0 +1,4 @@
+City: London
+Temperature: 29.7 °C
+Weather: overcast clouds
+Humidity: 36%
